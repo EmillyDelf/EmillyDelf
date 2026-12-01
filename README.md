@@ -24,23 +24,33 @@ Também tenho interesse em outras áreas do desenvolvimento, como aplicações W
 
 ### Linguagens e Desenvolvimento
 
-<img src="https://skillicons.dev/icons?i=python,java,javascript,django,react" alt="Python, Java, JavaScript, Django, React" />
-
-**React Native**
+<div>
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,django,react" alt="Python, Java, JavaScript, Django e React" />
+  <br/>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+</div>
 
 ### Banco de Dados
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
+<div>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL e MongoDB" />
+</div>
 
 ### Prototipação e Organização
 
-<img src="https://skillicons.dev/icons?i=figma,trello" alt="Figma, Trello" />
+<div>
+  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" />
+</div>
 
 ### Ferramentas
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,docker" alt="Git, GitHub, VS Code, PyCharm, Postman, Docker" />
-
-**Expo · Godot**
+<div>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,docker" alt="Git, GitHub, Visual Studio Code, PyCharm, Postman e Docker" />
+  <br/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
+</div>
 
 ---
 
@@ -56,8 +66,8 @@ Também tenho interesse em outras áreas do desenvolvimento, como aplicações W
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EmillyDelf&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmillyDelf&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=EmillyDelf&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmillyDelf&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 </div>
 
 ---
@@ -74,13 +84,13 @@ Também tenho interesse em outras áreas do desenvolvimento, como aplicações W
 
 <div align="center">
   <a href="mailto:emillyvitoriaprog@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+    <img src="https://img.shields.io/badge/Gmail-emillyvitoriaprog%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: emillyvitoriaprog@gmail.com" />
   </a>
   <a href="https://instagram.com/emilly.dev">
-    <img src="https://img.shields.io/badge/Instagram-@emilly.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-%40emilly.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @emilly.dev" />
   </a>
   <a href="https://github.com/EmillyDelf">
-    <img src="https://img.shields.io/badge/GitHub-EmillyDelf-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-EmillyDelf-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: EmillyDelf" />
   </a>
 </div>
 
