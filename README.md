@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:2563EB&height=200&section=header&text=Emilly%20Delf&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Development%20%7C%20Backend%20%7C%20Databases&descAlignY=60&descSize=16" width="100%" alt="Banner Emilly Delf" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:7F1D1D,100:E11D48&height=200&section=header&text=Emilly%20Delf&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Fullstack%20%7C%20Backend%20-%20Databases%20%7C%20Web%20Security&descAlignY=60&descSize=16" width="100%" alt="Banner Emilly Delf" />
 
 # Olá! Seja bem-vindo(a) ao meu GitHub.
 
@@ -12,63 +12,59 @@
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na UNIFIP**, em Patos — PB, com interesse em tecnologia, desenvolvimento de software e construção de soluções.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na UNIFIP**, em Patos — PB, com foco prioritário em **Desenvolvimento Web Fullstack, Backend e Engenharia de Dados**, além de interesse contínuo em **Cibersegurança e Segurança de Aplicações Web**.
 
-Tenho direcionado meus estudos principalmente para **Desenvolvimento Backend e Banco de Dados**, buscando aprofundar meus conhecimentos em lógica de programação, arquitetura de aplicações, APIs, modelagem de dados e boas práticas de desenvolvimento.
-
-Também tenho interesse em outras áreas do desenvolvimento, como aplicações Web, Mobile e prototipação de interfaces. Acredito que conhecer diferentes tecnologias e etapas do desenvolvimento contribui para uma visão mais completa da Engenharia de Software.
+Tenho direcionado meus estudos para arquitetura Cliente-Servidor, modelagem relacional e NoSQL, construção e documentação de APIs, testes automatizados e controle de acesso (autenticação e autorização). Também possuo conhecimentos complementares em desenvolvimento Mobile e prototipação de interfaces.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-### Linguagens e Desenvolvimento
+### Backend & Desenvolvimento Web
 
 <div>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,django,react" alt="Python, Java, JavaScript, Django e React" />
+  <img src="https://skillicons.dev/icons?i=python,django,java,javascript,typescript,react,nextjs,tailwind,bootstrap" alt="Python, Django, Java, JavaScript, TypeScript, React, Next.js, Tailwind CSS e Bootstrap" />
   <br/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/React_Native-111113?style=for-the-badge&logo=react&logoColor=E11D48" alt="React Native (Complementar)" />
 </div>
 
-### Banco de Dados
+### Banco de Dados & Modelagem
 
 <div>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL e MongoDB" />
-</div>
-
-### Prototipação e Organização
-
-<div>
-  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" />
-</div>
-
-### Ferramentas
-
-<div>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,docker" alt="Git, GitHub, Visual Studio Code, PyCharm, Postman e Docker" />
   <br/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
+  <img src="https://img.shields.io/badge/pgAdmin-111113?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="pgAdmin" />
+  <img src="https://img.shields.io/badge/MySQL_Workbench-111113?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL Workbench" />
+  <img src="https://img.shields.io/badge/draw.io-111113?style=for-the-badge&logo=diagramsdotnet&logoColor=E11D48" alt="draw.io" />
+</div>
+
+### Segurança, Documentação & Qualidade
+
+<div>
+  <img src="https://img.shields.io/badge/JWT-111113?style=for-the-badge&logo=jsonwebtokens&logoColor=E11D48" alt="JWT" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-111113?style=for-the-badge&logo=auth0&logoColor=FFFFFF" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/Swagger-111113?style=for-the-badge&logo=swagger&logoColor=FFFFFF" alt="Swagger" />
+  <img src="https://img.shields.io/badge/Unittest-111113?style=for-the-badge&logo=python&logoColor=E11D48" alt="Unittest" />
+</div>
+
+### Prototipação & Ferramentas
+
+<div>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,docker,figma" alt="Git, GitHub, VS Code, PyCharm, Postman, Docker e Figma" />
+  <br/>
+  <img src="https://img.shields.io/badge/Trello-111113?style=for-the-badge&logo=trello&logoColor=FFFFFF" alt="Trello" />
+  <img src="https://img.shields.io/badge/Expo-111113?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" />
+  <img src="https://img.shields.io/badge/Godot-111113?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF" alt="Godot" />
 </div>
 
 ---
 
 ## 🚀 Projetos em destaque
 
-- [**DistrictTASK**](https://github.com/EmillyDelf/DistrictTASK) — Sistema de gerenciamento de tarefas.
-- [**Edu Downloader**](https://github.com/EmillyDelf/EduDownloader_DesenvolvimentoMobile) — Aplicativo mobile voltado ao público docente.
-- [**AutoRent API**](https://github.com/EmillyDelf/AutoRent-API-web) — API REST para gerenciamento de locação de veículos.
-- [**Triagem Hospitalar**](https://github.com/EmillyDelf/TriagemHospitalar) — Sistema de gerenciamento de triagem hospitalar.
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=EmillyDelf&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmillyDelf&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
-</div>
+- [**Edu Downloader**](https://github.com/EmillyDelf/EduDownloader_DesenvolvimentoMobile) — Solução voltada ao público docente para gestão, organização e acesso estruturado a materiais didáticos (`React Native · Expo`).
+- [**DistrictTASK**](https://github.com/EmillyDelf/DistrictTASK) — Aplicação Web Fullstack para gerenciamento de tarefas, fluxos de produtividade e persistência de dados (`Web Fullstack · API · Banco de Dados`).
+- [**AutoRent API**](https://github.com/EmillyDelf/AutoRent-API-web) — API estruturada para gerenciamento de locação de veículos, regras de negócio, documentação e controle de acesso (`Python · Django · PostgreSQL · Swagger · JWT`).
+- [**Triagem Hospitalar**](https://github.com/EmillyDelf/TriagemHospitalar) — Sistema backend para gerenciamento de triagem hospitalar, priorização de atendimentos e integridade de registros (`Backend · Modelagem DER · Unittest`).
 
 ---
 
@@ -83,14 +79,14 @@ Também tenho interesse em outras áreas do desenvolvimento, como aplicações W
 ## 📫 Contato
 
 <div align="center">
-  <a href="mailto:emillyvitoriaprog@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-emillyvitoriaprog%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: emillyvitoriaprog@gmail.com" />
+  <a href="mailto:emillyvitoriaprog@gmail.com" style="text-decoration: none;">
+    <img src="https://img.shields.io/badge/Gmail-emillyvitoriaprog%40gmail.com-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: emillyvitoriaprog@gmail.com" />
   </a>
-  <a href="https://instagram.com/emilly.dev">
-    <img src="https://img.shields.io/badge/Instagram-%40emilly.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @emilly.dev" />
+  <a href="https://instagram.com/emilly.dev" style="text-decoration: none;">
+    <img src="https://img.shields.io/badge/Instagram-%40emilly.dev-111113?style=for-the-badge&logo=instagram&logoColor=E11D48" alt="Instagram: @emilly.dev" />
   </a>
-  <a href="https://github.com/EmillyDelf">
-    <img src="https://img.shields.io/badge/GitHub-EmillyDelf-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: EmillyDelf" />
+  <a href="https://github.com/EmillyDelf" style="text-decoration: none;">
+    <img src="https://img.shields.io/badge/GitHub-EmillyDelf-111113?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: EmillyDelf" />
   </a>
 </div>
 
@@ -98,8 +94,8 @@ Também tenho interesse em outras áreas do desenvolvimento, como aplicações W
 
 <div align="center">
 
-**Obrigada pela visita, devs!** 💜
+**Conecte-se e acompanhe meus projetos.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:09090B&height=100&section=footer" width="100%" alt="Rodapé" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:7F1D1D,100:09090B&height=100&section=footer" width="100%" alt="Rodapé" />
 
 </div>
