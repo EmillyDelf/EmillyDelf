@@ -36,6 +36,7 @@ Tenho direcionado meus estudos para arquitetura Cliente-Servidor, modelagem rela
   <img src="https://img.shields.io/badge/pgAdmin-111113?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="pgAdmin" />
   <img src="https://img.shields.io/badge/MySQL_Workbench-111113?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL Workbench" />
   <img src="https://img.shields.io/badge/draw.io-111113?style=for-the-badge&logo=diagramsdotnet&logoColor=E11D48" alt="draw.io" />
+  <img src="https://img.shields.io/badge/dbdesigner.net-111113?style=for-the-badge&logo=databricks&logoColor=E11D48" alt="dbdesigner.net" />
 </div>
 
 ### Segurança, Documentação & Qualidade
